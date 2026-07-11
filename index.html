@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Murni Women Style STABAT</title>
+
+    <style>
+        margin:0;
+        box-sizing:border-box;
+        font-family:Arial, sans-serif;
+    }
+    .kategori{
+    width:100%;
+    background:white;
+}
+
+.accordion{
+    border-bottom:1px solid #ddd;
+}
+
+.accordion-btn{
+    width:100%;
+    padding:20px;
+    border:none;
+    background:white;
+    text-align:left;
+    font-size:20px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.accordion-content{
+    display:none;
+    padding:15px 20px;
+}
+
+.accordion-content a{
+    display:block;
+    text-decoration:none;
+    color:#333;
+    padding:8px 0;
+}
+
+    header{
+background:#6b4226;
+color:white;
+padding:20px;
+text-align:center;
+}
+    nav{
+background:#4e2f1c;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-weight:bold;
+}
+
+    body{
+        background:#f5f5f5;
+    }
+
+    header{
+        background:#7b4f2b;
+        padding:10px;
+        color:white;
+        text-align:center;
+    }
+
+    .hero{
+        height:80vh;
+        background:url('toko1.jpg');
+        background-size:cover;
+        background-position:center;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+    }
+
+    .hero-content{
+        background:rgba(0,0,0,0.5);
+        color:white;
+        padding:30px;
+        border-radius:15px;
+    }
+
+    .hero-content h1{
+        font-size:50px;
+        margin-bottom:15px;
+    }
+
+    .hero-btn{
+        display:inline-block;
+        margin-top:15px;
+        background:#d4af37;
+        color:white;
+        text-decoration:none;
+        padding:12px 25px;
+        border-radius:8px;
+    }
+
+    .produk{
+        padding:80px 10%;
+    }
+
+    .judul{
+        text-align:center;
+        margin-bottom:40px;
+    }
+
+    .produk-grid{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+        gap:30px;
+    }
+
+    .card{
+        background:white;
+        border-radius:15px;
+        overflow:hidden;
+        box-shadow:0 5px 15px rgba(0,0,0,0.15);
+
+        opacity:0;
+        transform:translateY(50px);
+        transition:0.8s;
+    }
+
+    .card.show{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+    .card img{
+        width:100%;
+        height:250px;
+        object-fit:cover;
+    }
+
+    .card-content{
+        padding:20px;
+        text-align:center;
+    }
+
+    .price{
+        font-size:22px;
+        color:#7b4f2b;
+        font-weight:bold;
+        margin:15px 0;
+    }
+
+    .btn{
+        display:inline-block;
+        text-decoration:none;
+        background:#7b4f2b;
+        color:white;
+        padding:12px 25px;
+        border-radius:8px;
+    }
+
+    footer{
+        background:#222;
+        color:white;
+        text-align:center;
+        padding:30px;
+        margin-top:50px;
+    }
+
+    .about{
+background:white;
+line-height:1.8;
+}
+
+footer{
+background:#4e2f1c;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+    </style>
+
+</head>
+
+<body>
+<header>
+    <h1>MURNI WOMEN STYLE</h1>
+</header>
+
+<nav>
+<a href="#">Beranda</a>
+<a href="#produk">Produk</a>
+<a href="#tentang">Tentang Kami</a>
+<a href="#kontak">Kontak</a>
+</nav>
+
+<section class="hero">
+
+    <div class="hero-content">
+        <h1>Toko Pakaian Korean Look</h1>
+        <p>Model Tidak Pasaran,Bahan Nyaman dan Harga Terjangkau</p>
+
+        <a href="#produk" class="hero-btn">
+            Lihat Produk
+        </a>
+    </div>
+
+</section>
+
+<section id="produk" class="produk">
+
+    <h2 class="judul">Produk Unggulan</h2>
+
+    <div class="produk-grid">
+
+        <div class="card reveal">
+            <img src="strip2.jpg">
+            <div class="card-content">
+                <h3>Baju Strip Wanita</h3>
+                <p>Tebal dan Nyaman</p>
+                <p class="price">Rp 150.000</p>
+
+                <a href="https://wa.me/6282277720471"
+                target="_blank"
+                class="btn">
+                Beli Sekarang
+                </a>
+            </div>
+        </div>
+
+        <div class="card reveal">
+            <img src="jeans.jpg">
+            <div class="card-content">
+                <h3>Jeans Wanita Remaja</h3>
+                <p>Kesan Mahal dan Nyaman Dipakai</p>
+                <p class="price">Rp.210.000</p>
+
+                <a href="https://wa.me/6289508702013"
+                target="_blank"
+                class="btn">
+                Beli Sekarang
+                </a>
+            </div>
+        </div>
+         <div class="card reveal">
+            <img src="bajustrip.jpeg">
+            <div class="card-content">
+                <h3>Kaos Strip Kekinian</h3>
+                <p> Kaos Korean Look</p>
+                <p class="price">Rp 155.000</p>
+
+                <a href="https://wa.me/6282277720471"
+                target="_blank"
+                class="btn">
+                Beli Sekarang
+                </a>
+            </div>
+        </div>
+        <div class="card reveal">
+            <img src="kaos.jpg">
+            <div class="card-content">
+                <h3>Kaos Remaja Wanita</h3>
+                <p>Bahan Adem dan Tebal</p>
+                <p class="price">Rp 140.000</p>
+
+                <a href="https://wa.me/6289508702013"
+                target="_blank"
+                class="btn">
+                Beli Sekarang
+                </a>
+            </div>
+        </div>
+        <div class="card reveal">
+            <img src="sweter.jpg">
+            <div class="card-content">
+                <h3>Sweter Korean Look</h3>
+                <p>Bahan Adem</p>
+                <p class="price">Rp.165.000</p>
+
+                <a href="https://wa.me/6289508702013"
+                target="_blank"
+                class="btn">
+                Beli Sekarang
+                </a>
+            </div>
+        </div>
+        <div class="card reveal">
+            <img src="blouse.jpg">
+            <div class="card-content">
+                <h3>Blouse Kekinian</h3>
+                <p>Korean Look Bahan Premium</p>
+                <p class="price">Rp 170.000</p>
+
+                <a href="https://wa.me/6289508702013"
+                target="_blank"
+                class="btn">
+                Beli Sekarang
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<center>
+<section class="section about" id="tentang">
+<h2>Tentang Kami</h2>
+
+<p>
+Selamat datang di Toko Baju Murni Stabat, tempat belanja pakaian yang menyediakan berbagai pilihan busana dengan kualitas terbaik dan harga yang terjangkau. Kami hadir untuk memenuhi kebutuhan fashion masyarakat dengan koleksi pakaian yang nyaman dipakai, mengikuti tren, dan cocok digunakan dalam berbagai aktivitas.
+
+Di Toko Baju Murni Stabat, kami menyediakan beragam pilihan pakaian untuk pria, wanita, dan anak-anak dengan mengutamakan kualitas bahan serta kepuasan pelanggan. Kami percaya bahwa penampilan yang baik dapat meningkatkan rasa percaya diri, sehingga kami selalu berusaha memberikan produk dan pelayanan yang terbaik.
+</p>
+
+<br>
+
+<p>
+Visi
+Menjadi toko pakaian terpercaya di Stabat yang dikenal melalui kualitas produk dan pelayanan yang memuaskan.
+</p>
+</section>
+</center>
+<section class="section" id="kontak">
+    <center>
+<h2>Kontak Kami</h2>
+<p><b>Alamat:</b> 
+    Jln.SUDIRMAN STABAT
+</p>
+<p><b>Telepon:</b> 
+<a href="tel:+6289508702013"> +6289508702013 </a>
+</p>
+<p><b>Instagram:</b> 
+<a href="https://www.instagram.com/murniwomenstyle?igsh=MThrNzFxMzNsb2JqOA==" target="_blank">
+@murniwomenstyle </a>
+</p>
+<p><b>Maps:</b>
+<a href="https://maps.app.goo.gl/fLv4vA5WRu4az2mUA" target="_blank">
+https://maps.app.goo.gl/fhRyKJj5xChyyFuF6 </a>
+</p>
+</center>
+
+
+</section>
+
+<footer>
+<p>© 2026 TOKO PAKAIAN WANITA KEKINIAN STABAT | All Rights Reserved</p>
+</footer>
+<script>
+
+function reveal() {
+
+    const cards = document.querySelectorAll('.reveal');
+
+    cards.forEach(card => {
+
+        const windowHeight = window.innerHeight;
+        const cardTop = card.getBoundingClientRect().top;
+
+        if (cardTop < windowHeight - 100) {
+            card.classList.add('show');
+        }
+
+    });
+
+}
+
+window.addEventListener('scroll', reveal);
+
+reveal();
+</script>
+
+</body>
+</html>
